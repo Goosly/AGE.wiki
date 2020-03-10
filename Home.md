@@ -5,3 +5,5 @@
 * Visually marking new competitors and staff
 * Allowing to filter by name
 * Allowing to sort by name, or by assignment in an event
+
+Please read through the pages in the menu on the right to learn everything about AGE.
