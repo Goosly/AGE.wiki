@@ -6,4 +6,4 @@
 * Allowing to filter by name
 * Allowing to sort by name, or by assignment in an event
 
-Reading through the pages in the menu on the right will guide you through all features AGES provides.
+Reading through the pages in the menu on the right will guide you through all features AGE provides.
